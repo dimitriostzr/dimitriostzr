@@ -1,6 +1,6 @@
 ## Dimitrios T
 
-Principal Product Engineer & Software Architect, based in Athens, Greece.
+Principal Product Engineer & Software Architect.
 
 I take a product from idea to production in weeks, as both architect and builder, with 24 years of experience in enterprise software development and SaaS systems.
 
